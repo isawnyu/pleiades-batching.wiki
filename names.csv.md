@@ -18,6 +18,10 @@ When adding a name to a new place that is being created via [[places.csv]], use 
 
 #### language
 
+*A standard identifier that accurately describes the language and script of this name as found in the witness(es).*
+
+Insert a "language tag" as defined in [IETF BCP 47](http://www.rfc-editor.org/rfc/bcp/bcp47.txt) that is registered in the Pleiades ["Language and Script" vocabulary](https://pleiades.stoa.org/vocabularies/ancient-name-languages). E.g., "ar" for Arabic in its customary script or "grc-Latn" for ancient Greek in Latin characters.
+
 ### Required in combination
 
 One or both of the following fields must be populated. Editorial preference is both fields:
@@ -59,3 +63,8 @@ Insert the URI slug of the existing name resource in Pleiades that you wish to u
 #### pid
 
 As above.
+
+### Optional fields: if blank, existing values will be left untouched
+
+All other fields as specified above.
+
