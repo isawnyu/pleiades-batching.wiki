@@ -2,6 +2,14 @@
 
 ### nameid ###
 
+If the information in this row is meant to create a new name entry in Pleiades:
+
+ - An alphanumeric string, unique in this column, that will be used in the [[names_references.csv]] and [[names_time_periods.csv]] files in order to match up their entries with this name.
+
+Otherwise:
+
+ - The URL slug of the existing name resource in Pleiades that you wish to update. E.g., if you wish to update the content at https://pleiades.stoa.org/places/557821256/tromentina, then this field must contain the string "tromentina".
+
 ### pid ###
 
 ### language ###
