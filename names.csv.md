@@ -40,7 +40,7 @@ One or both of the following fields must be populated. Editorial preference is b
 
 #### summary
 
-*A concise description of the name resource.*
+*A concise description of the name resource.* [:information_source:](https://pleiades.stoa.org/help/editorial-guidelines#about-descriptions)
 
 #### association_certainty
 
