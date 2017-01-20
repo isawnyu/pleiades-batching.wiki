@@ -1,6 +1,10 @@
+When preparing data to submit to *Pleiades* in bulk, the "names.csv" file must be structured and populated as outlined in this document. 
+
+The information icon ( :information_source: ) is used below to provide links to relevant documentation on the *Pleiades* website. Please consult these links to ensure the data you encode in this file is ready to pass pre-upload validation tests.
+
 ## When creating a new name resource:
 
-### Required fields: blanks are invalid
+### Required fields (blanks are invalid)
 
 #### nameid
 
@@ -32,7 +36,7 @@ One or both of the following fields must be populated. Editorial preference is b
 
 *Romanized form(s) of the attested name.* [:information_source:](https://pleiades.stoa.org/help/name-romanization-guide) 
 
-### Required, but defaults will automatically replace blank values
+### Required (defaults will automatically replace blank values)
 
 #### summary
 
@@ -46,7 +50,7 @@ One or both of the following fields must be populated. Editorial preference is b
 
 #### transcription_completeness
 
-### Optional
+### Optional (blanks are ok)
 
 #### details
 
@@ -58,7 +62,7 @@ One or both of the following fields must be populated. Editorial preference is b
 
 ## When updating an existing name resource:
 
-### Required fields: blanks are invalid
+### Required fields (blanks are invalid)
 
 #### nameid
 
@@ -68,7 +72,7 @@ Insert the URI slug of the existing name resource in Pleiades that you wish to u
 
 As above.
 
-### Optional fields: if blank, existing values will be left untouched
+### Optional fields (if blank, existing values will be left untouched)
 
 All other fields as specified above.
 
