@@ -18,9 +18,7 @@ When adding a name to a new place that is being created via [[places.csv]], use 
 
 #### language
 
-*A standard identifier that accurately describes the language and script of this name as found in the witness(es).* [:information_source:](https://pleiades.stoa.org/help/editorial-guidelines#names-language "More information about name languages and scripts in the Editorial Guidelines")
-
-Insert a "language tag" as defined in [IETF BCP 47](http://www.rfc-editor.org/rfc/bcp/bcp47.txt) that is registered in the Pleiades ["Language and Script" vocabulary](https://pleiades.stoa.org/vocabularies/ancient-name-languages). E.g., "ar" for Arabic in its customary script or "grc-Latn" for ancient Greek in Latin characters.
+*A standard identifier (language tag) that accurately describes the language and script of this name as found in the witness(es).* [:information_source:](https://pleiades.stoa.org/help/editorial-guidelines#names-language)
 
 ### Required in combination
 
@@ -32,7 +30,7 @@ One or both of the following fields must be populated. Editorial preference is b
 
 #### romanized
 
-*Romanized form(s) of the attested form.* [:information_source:](https://pleiades.stoa.org/help/name-romanization-guide) 
+*Romanized form(s) of the attested name.* [:information_source:](https://pleiades.stoa.org/help/name-romanization-guide) 
 
 ### Required, but defaults will automatically replace blank values
 
