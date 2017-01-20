@@ -24,7 +24,7 @@ Insert a "language tag" as defined in [IETF BCP 47](http://www.rfc-editor.org/rf
 
 ### Required in combination
 
-One or both of the following fields must be populated. Editorial preference is both fields:
+One or both of the following fields must be populated. Editorial preference is both fields.
 
 #### attested
 
@@ -32,9 +32,13 @@ One or both of the following fields must be populated. Editorial preference is b
 
 #### romanized
 
+*Romanized form(s) of the attested form.* [:information_source:](https://pleiades.stoa.org/help/name-romanization-guide) 
+
 ### Required, but defaults will automatically replace blank values
 
 #### summary
+
+*A concise description of the name resource.*
 
 #### association_certainty
 
