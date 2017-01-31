@@ -70,7 +70,7 @@ Insert the URI slug of the existing name resource in Pleiades that you wish to u
 
 #### pid
 
-[# As above].
+[As above](#pid).
 
 ### Optional fields (if blank, existing values will be left untouched)
 
