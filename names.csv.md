@@ -44,8 +44,11 @@ One or both of the following fields must be populated. Editorial preference is b
 
 #### association_certainty
 
+*Level of certainty in association between this name and the associated place.* [:information_source:](https://pleiades.stoa.org/help/editorial-guidelines#names-certainty)
+
 #### name_type
 
+*The sort of name 
 #### transcription_accuracy
 
 #### transcription_completeness
