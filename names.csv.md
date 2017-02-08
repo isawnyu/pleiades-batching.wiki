@@ -1,7 +1,17 @@
 When preparing data to submit to *Pleiades* in bulk, the "names.csv" file must be structured and populated as outlined in this document. 
 
-- 
-{:toc}
+## Table of Contents:
+
+ - [When creating a new name resource](#when-creating-a-new-name-resource)
+   - [Required fields (blanks are invalid)](#required-fields-blanks-are-invalid)
+   - [Required in combination](#required-in-combination)
+   - [Required (defaults will automatically replace blank values)](#required-defaults-will-automatically-replace-blank-values)
+   - [Optional (blanks are ok)](#optional-blanks-are-ok)
+ - [When updating an existing name resource](#when-updating-an-existing-name-resource)
+   - [Required fields (blanks are invalid)](#required-fields-blanks-are-invalid-1)
+   - [Optional fields (if blank, existing values will be left untouched)](#optional-fields-if-blank-existing-values-will-be-left-untouched)
+   - [Disallowed fields](#disallowed-fields)
+
 
 ## When creating a new name resource:
 
