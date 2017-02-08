@@ -1,6 +1,7 @@
 When preparing data to submit to *Pleiades* in bulk, the "names.csv" file must be structured and populated as outlined in this document. 
 
-The information icon ( :information_source: ) is used below to provide links to relevant documentation on the *Pleiades* website. Please consult these links to ensure the data you encode in this file is ready to pass pre-upload validation tests.
+- 
+{:toc}
 
 ## When creating a new name resource:
 
@@ -18,7 +19,7 @@ A UTF8-encoded alphanumeric string, unique in this column, that will be used in 
 
 A UTF8-encoded string.
 
-When adding a name to an existing Pleiades place resource, use the full [Pleiades Uniform Resource Identifier](https://pleiades.stoa.org/help/what-are-pleiades-uris) for the corresponding place, e.g., "https://pleiades.stoa.org/places/557821256".
+When adding a name to an existing Pleiades place resource, use the full [Pleiades Uniform Resource Identifier](https://pleiades.stoa.org/help/what-are-pleiades-uris) for the corresponding place, e.g., ```https://pleiades.stoa.org/places/557821256```.
 
 When adding a name to a new place that is being created via [[places.csv]], use the temporary "pid" value you assigned to the place resource in that file, preceded by an octothorpe (#). E.g., "#place73" or "#5". 
 
@@ -126,7 +127,7 @@ A UTF8-encoded string containing a comma-delimited list of Pleiades usernames an
 
 #### nameid
 
-Insert the full URI of the existing name resource in Pleiades that you wish to update. E.g., "https://pleiades.stoa.org/places/557821256/tromentina".
+Insert the full URI of the existing name resource in Pleiades that you wish to update. E.g., ```https://pleiades.stoa.org/places/557821256/tromentina```.
 
 #### pid
 
