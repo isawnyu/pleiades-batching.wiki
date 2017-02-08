@@ -90,9 +90,23 @@ The meaning of these terms is defined in [the Pleiades "Name Accuracy" vocabular
 
 #### transcription_completeness
 
+*The degree to which surviving witness(es) preserve the complete form of the name.*
+
+A string containing one of the following values:
+
+ * "complete"
+ * "reconstructable"
+ * "non-reconstructable"
+
+The meaning of these terms is defined in [the Pleiades "Name Completeness" vocabulary](https://pleiades.stoa.org/vocabularies/name-completeness).
+
 ### Optional (blanks are ok)
 
 #### details
+
+*Optional field for extended description, argument, linguistic discussion, etc.*
+
+A UTF8-encoded string, which may be either plain text or an XHTML ```<div>``` element containing markup. Note that CSS style, JavaScript, or multimedia embeds are not allowed.
 
 #### slug
 
