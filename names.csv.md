@@ -110,9 +110,15 @@ A UTF8-encoded string, which may be either plain text or an XHTML ```<div>``` el
 
 #### slug
 
+A UTF8-encoded, lower-case string that will function as the final component for the URI of the name resource being created. Only the characters "a" through "z", the hyphen ("-"), and Arabic numerals are permitted. The slug must be unique in the context of the parent place resource. If left blank, an appropriate slug will be generated from the first Romanized form of the name. 
+
 #### creators
 
+A UTF8-encoded string containing a comma-delimited list of Pleiades usernames and/or plain-text names to whom the creation of the name resource is to be attributed. Plain-text names should only be included for individuals who have co-authored the resource, but who cannot for some reason get a Pleiades account. Note that if commas are used in this field, the full string must be surrounded with double quotes.
+
 #### contributors
+
+A UTF8-encoded string containing a comma-delimited list of Pleiades usernames and/or plain-text names to whom credit for assisting in the creation of the name resource is to be attributed. Individuals listed in the "creators" field must not be listed in the "contributors" field.
 
 ## When updating an existing name resource:
 
@@ -120,7 +126,7 @@ A UTF8-encoded string, which may be either plain text or an XHTML ```<div>``` el
 
 #### nameid
 
-Insert the URI slug of the existing name resource in Pleiades that you wish to update. E.g., "https://pleiades.stoa.org/places/557821256/tromentina".
+Insert the full URI of the existing name resource in Pleiades that you wish to update. E.g., "https://pleiades.stoa.org/places/557821256/tromentina".
 
 #### pid
 
@@ -130,3 +136,8 @@ Insert the URI slug of the existing name resource in Pleiades that you wish to u
 
 All other fields as specified above.
 
+### Disallowed fields
+
+#### slug 
+
+Must be left blank.
