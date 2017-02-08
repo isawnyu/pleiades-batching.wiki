@@ -78,6 +78,16 @@ The value "undefined" may only be used in the case of legacy data drawn from a d
 
 #### transcription_accuracy
 
+*The degree to which extant witnesses are thought to have communicated the attested form of the name correctly and without corruption or interpolation.*
+
+A string containing one of the following values:
+
+ * "accurate"
+ * "false"
+ * "inaccurate"
+
+The meaning of these terms is defined in [the Pleiades "Name Accuracy" vocabulary](https://pleiades.stoa.org/vocabularies/name-accuracy).
+
 #### transcription_completeness
 
 ### Optional (blanks are ok)
